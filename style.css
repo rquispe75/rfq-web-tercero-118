@@ -1,0 +1,118 @@
+/* Iniciales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+/* Centrar tarjeta */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #6a848e;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Tarjeta */
+.card {
+  width: 30rem;
+  background: rgb(237, 232, 232);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.1);
+}
+
+/* Header */
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.avatar {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background-image: url('/stunning-traditional-user-avatar-transparent-background-with-green-checkmark-premium-free-png.png');
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+}
+
+.info h1 {
+  font-size: 1.6rem;
+}
+
+.info p {
+  font-size: 1.2rem;
+  color: gray;
+}
+
+/* Estadísticas */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.number {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.label {
+  font-size: 1.2rem;
+  color: gray;
+}
+
+/* Botones */
+.actions {
+  display: flex;
+}
+
+.btn {
+  flex-grow: 1;
+  padding: 1rem;
+  border: none;
+  cursor: pointer;
+  font-size: 1.4rem;
+  border-radius: 0.5rem;
+}
+
+/* Colores primarios de los botones */
+.btn.primary {
+  background: #6197d0;
+  color: white;
+  margin-right: 0.5rem;
+}
+
+.btn.secondary {
+  background: rgb(198, 237, 192);
+  border: 0.5px solid #007bff;
+  color: #007bff;
+}
+
+/* Hover al pasar el mouse */
+.btn.primary:hover {
+  background: #0056b3;
+}
+
+.btn.secondary:hover {
+  background: #007bff;
+  color: white;
+}
